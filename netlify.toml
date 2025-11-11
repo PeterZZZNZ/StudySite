@@ -1,0 +1,10 @@
+[build]
+  publish = "Revhub"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/science-eq"
+  to = "/.netlify/functions/science-eq"
+  status = 200
+  force = true
+
